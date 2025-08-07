@@ -106,11 +106,9 @@ async function colorHeaderHandler(e) {
         return {}
     }
     const identity = await browser.contextualIdentities.get(cookieStoreId)
-    if (identity.name.startsWith("PwnFox-")) {
         const name = "X-PwnFox-Color"
         const value = colorMap[identity.color]
         e.requestHeaders.push({ name, value })
-    }
     return { requestHeaders: e.requestHeaders }
 }
 
