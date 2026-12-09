@@ -2,7 +2,7 @@
   "description": "Pwnfox (modified by dpe)",
   "manifest_version": 2,
   "name": "PwnFox_dpe",
-  "version": "1.0.2-dpe",
+  "version": "1.0.3-dpe",
   "icons": {
     "48": "icons/icon.svg"
   },
